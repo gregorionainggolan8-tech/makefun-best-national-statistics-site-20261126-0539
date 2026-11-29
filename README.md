@@ -1,5 +1,11 @@
 # NusaStat — Portal Statistik Indonesia
 
+[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/gregorionainggolan8-tech/makefun-best-national-statistics-site-20261126-0539/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/gregorionainggolan8-tech/makefun-best-national-statistics-site-20261126-0539/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+
+Entri untuk kompetisi [make.fun — Make the best national statistics site](https://make.fun/bounty/best-national-statistics-site-20261126-0539).
+
 Situs statistik nasional orisinal tentang Indonesia: penduduk, ekonomi,
 pendidikan, kesehatan, ketenagakerjaan, dan daerah. Berjalan sepenuhnya
 luring dari file statis di `app/` — tanpa jaringan, tanpa build step.
